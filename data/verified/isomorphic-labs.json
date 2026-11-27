@@ -150,6 +150,52 @@
           "quote": "new investors MGX, Temasek, CapitalG, and the UK Sovereign AI Fund"
         }
       ]
+    },
+    {
+      "stage": "series-c",
+      "month": "2026-11",
+      "amountEur": 4550004550,
+      "amountOriginal": 5000000000,
+      "currency": "USD",
+      "investors": [
+        "Greenoaks",
+        "Sequoia Capital",
+        "Andreessen Horowitz",
+        "Alphabet",
+        "Thrive Capital",
+        "MGX",
+        "GV",
+        "CapitalG",
+        "Temasek",
+        "UK Sovereign AI Fund"
+      ],
+      "sources": [
+        {
+          "field": "amount",
+          "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+          "quote": "Isomorphic Labs announces it has raised $5 Billion in Series C funding."
+        },
+        {
+          "field": "stage",
+          "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+          "quote": "Isomorphic Labs announces it has raised $5 Billion in Series C funding."
+        },
+        {
+          "field": "month",
+          "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+          "quote": "November 17, 2026"
+        },
+        {
+          "field": "investors",
+          "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+          "quote": "The round was co-led by Greenoaks and Sequoia Capital, alongside Andreessen Horowitz (a16z) and several other new investors, with continued significant investment from Alphabet."
+        },
+        {
+          "field": "investors",
+          "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+          "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund."
+        }
+      ]
     }
   ]
 }

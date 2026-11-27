@@ -10,8 +10,8 @@
     "fintech"
   ],
   "status": "private",
-  "unicorn": false,
-  "lastValuationEur": 895896793,
+  "unicorn": true,
+  "lastValuationEur": 1823486506,
   "founders": [
     "Boyko Karadzhov",
     "Hristo Borisov"
@@ -40,14 +40,19 @@
       "quote": "Company payments and expense management firm Payhawk has closed"
     },
     {
-      "field": "valuation",
-      "url": "https://techcrunch.com/2022/02/28/payhawk-becomes-a-unicorn-as-it-extends-its-series-b/",
-      "quote": "The startup confirms that it has reached a post-money valuation of $1 billion"
-    },
-    {
       "field": "tagline",
       "url": "https://www.prnewswire.com/news-releases/payhawk-unveils-ai-office-of-the-cfo---bringing-enterprise-ready-ai-to-finance-operations-302417941.html",
       "quote": "Payhawk is a leading spend management platform that's transforming how global businesses handle company spending."
+    },
+    {
+      "field": "valuation",
+      "url": "https://am.gs.com/en-int/advisors/news/press-release/2026/payhawk-series-c-investment-goldman-sachs-alternatives",
+      "quote": "Payhawk today announced a $280 million Series C round led by Growth Equity at Goldman Sachs Alternatives, valuing the business at $2 billion"
+    },
+    {
+      "field": "unicorn",
+      "url": "https://am.gs.com/en-int/advisors/news/press-release/2026/payhawk-series-c-investment-goldman-sachs-alternatives",
+      "quote": "Payhawk today announced a $280 million Series C round led by Growth Equity at Goldman Sachs Alternatives, valuing the business at $2 billion"
     }
   ],
   "rounds": [
@@ -205,6 +210,53 @@
           "field": "investors",
           "url": "https://techcrunch.com/2022/02/28/payhawk-becomes-a-unicorn-as-it-extends-its-series-b/",
           "quote": "Sprints Capital, Endeavor Catalyst, HubSpot Ventures and Jigsaw VC are also participating in the round"
+        }
+      ]
+    },
+    {
+      "stage": "series-c",
+      "month": "2026-11",
+      "amountEur": 255288111,
+      "amountOriginal": 280000000,
+      "currency": "USD",
+      "postMoneyValuationEur": 1823486506,
+      "investors": [
+        "Goldman Sachs Alternatives",
+        "QED Investors",
+        "Greenoaks",
+        "Lightspeed Venture Partners",
+        "Hedosophia",
+        "Bek Ventures",
+        "Galdana Ventures",
+        "Cogito Capital",
+        "Inveready",
+        "Invus"
+      ],
+      "sources": [
+        {
+          "field": "amount",
+          "url": "https://am.gs.com/en-int/advisors/news/press-release/2026/payhawk-series-c-investment-goldman-sachs-alternatives",
+          "quote": "Payhawk today announced a $280 million Series C round led by Growth Equity at Goldman Sachs Alternatives, valuing the business at $2 billion"
+        },
+        {
+          "field": "stage",
+          "url": "https://am.gs.com/en-int/advisors/news/press-release/2026/payhawk-series-c-investment-goldman-sachs-alternatives",
+          "quote": "Growth Equity at Goldman Sachs Alternatives leads an all-equity Series C round"
+        },
+        {
+          "field": "month",
+          "url": "https://am.gs.com/en-int/advisors/news/press-release/2026/payhawk-series-c-investment-goldman-sachs-alternatives",
+          "quote": "LONDON — November 18, 2026"
+        },
+        {
+          "field": "investors",
+          "url": "https://am.gs.com/en-int/advisors/news/press-release/2026/payhawk-series-c-investment-goldman-sachs-alternatives",
+          "quote": "All existing investors, including QED, Greenoaks, Lightspeed, Hedosophia and Bek Ventures, participated"
+        },
+        {
+          "field": "investors",
+          "url": "https://am.gs.com/en-int/advisors/news/press-release/2026/payhawk-series-c-investment-goldman-sachs-alternatives",
+          "quote": "Cogito Capital, Inveready and Invus"
         }
       ]
     }

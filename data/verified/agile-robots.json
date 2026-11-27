@@ -54,11 +54,6 @@
       "quote": "In November 2023 Agile Robots acquired the Munich-based robotics company Franka Emika, which had filed for insolvency earlier that year."
     },
     {
-      "field": "valuation",
-      "url": "https://www.startbase.com/news/agile-robots-wird-zum-einhorn/",
-      "quote": "the robot start-up Agile Robots broke through the one billion US dollar valuation mark with the conclusion of its Series C financing round"
-    },
-    {
       "field": "tagline",
       "url": "https://en.wikipedia.org/wiki/Agile_Robots",
       "quote": "The company develops industrial robots and automation systems for manufacturing and logistics applications."
@@ -144,15 +139,16 @@
       ]
     },
     {
-      "stage": "series-d",
+      "stage": "series-f+",
       "month": "2026-11",
-      "amountEur": 449357419,
+      "amountEur": 451222814,
       "amountOriginal": 500000000,
       "currency": "USD",
       "investors": [
         "SoftBank Group",
         "NVIDIA",
-        "Hitachi"
+        "Hitachi",
+        "T.Capital"
       ],
       "sources": [
         {
@@ -169,10 +165,20 @@
           "field": "investors",
           "url": "https://www.handelsblatt.com/technik/ki/robotik-agile-robots-jetzt-mit-85-milliarden-dollar-bewertet/100265688.html",
           "quote": "Angeführt von der Softbank Group aus Japan stecken unter anderem der Chipkonzern Nvidia und die Hitachi-Gruppe 500 Millionen Dollar in den Spezialisten für humanoide Roboter"
+        },
+        {
+          "field": "stage",
+          "url": "https://tech.eu/2026/11/12/softbank-leads-500m-funding-round-in-agile-robots/",
+          "quote": "The Japanese multinational led the Series F funding round, which also features Nvidia, Hitachi, and T Capital and valued Agile at $8.5bn."
+        },
+        {
+          "field": "investors",
+          "url": "https://tech.eu/2026/11/12/softbank-leads-500m-funding-round-in-agile-robots/",
+          "quote": "The Japanese multinational led the Series F funding round, which also features Nvidia, Hitachi, and T Capital and valued Agile at $8.5bn."
         }
       ]
     }
   ],
-  "lastValuationEur": 7639076121,
+  "lastValuationEur": 7670787835,
   "tagline": "Develops industrial robots and automation systems for manufacturing and logistics applications."
 }
